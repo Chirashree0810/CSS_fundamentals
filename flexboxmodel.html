@@ -1,0 +1,126 @@
+<!-- 
+    Program: CSS Flexbox Model Demonstration
+    Author: Chirashree
+    Topic: CSS Fundamentals - Flexbox Model
+-->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Flexbox Model Example</title>
+
+  <style>
+    /* 
+      🔹 FLEXBOX BASICS:
+      The Flexbox (Flexible Box Layout) model is used to design 
+      responsive and efficient layouts.
+
+      It helps in aligning and distributing space among items 
+      inside a container — even when their sizes are unknown.
+    */
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      text-align: center;
+      margin: 20px;
+    }
+
+    h1 {
+      color: darkblue;
+    }
+
+    /* -------------------------------------------------------------
+       📦 FLEX CONTAINER
+       - The parent element that contains flex items.
+       - Must have "display: flex" to activate flexbox behavior.
+    ------------------------------------------------------------- */
+    .flex-container {
+      display: flex; /* Activates Flexbox layout */
+      flex-direction: row; /* Arranges items in a horizontal row (default) */
+      justify-content: space-around; /* Distributes space evenly between items */
+      align-items: center; /* Vertically centers the items */
+      flex-wrap: wrap; /* Allows items to move to the next line if needed */
+      background-color: #d6eaf8;
+      border: 3px solid #1b4f72;
+      padding: 20px;
+      height: 250px;
+      border-radius: 10px;
+    }
+
+    /* -------------------------------------------------------------
+       🎨 FLEX ITEMS
+       - The child elements inside the flex container.
+       - Each box below is a flex item.
+    ------------------------------------------------------------- */
+    .flex-item {
+      background-color: #5dade2;
+      color: white;
+      padding: 30px;
+      margin: 10px;
+      font-size: 18px;
+      border-radius: 10px;
+      text-align: center;
+      width: 100px; /* Fixed width for demonstration */
+      transition: 0.3s;
+    }
+
+    /* Hover effect for interactivity */
+    .flex-item:hover {
+      background-color: #2e86c1;
+      transform: scale(1.1);
+    }
+
+    /* -------------------------------------------------------------
+       🎛️ FLEX ITEM PROPERTIES (Individual Control)
+       - Used to change the order or size behavior of specific items.
+    ------------------------------------------------------------- */
+    .item1 {
+      order: 2; /* Changes display order (default order = 0) */
+      flex-grow: 1; /* Allows this box to grow more if space is available */
+    }
+
+    .item2 {
+      order: 1; /* Appears before item1 due to lower order value */
+      flex-grow: 2; /* Grows twice as much as others */
+    }
+
+    .item3 {
+      order: 3; /* Appears after item1 and item2 */
+      flex-shrink: 0; /* Prevents shrinking when space is tight */
+      align-self: flex-end; /* Overrides parent’s align-items for this item */
+    }
+
+    .item4 {
+      order: 4;
+      flex-basis: 120px; /* Sets initial width before growing/shrinking */
+    }
+
+    /* Note:
+       ➤ flex-grow: controls how much a flex item can expand.
+       ➤ flex-shrink: controls how much a flex item can shrink.
+       ➤ flex-basis: defines the starting size before adjustments.
+    */
+  </style>
+</head>
+
+<body>
+  <h1>Understanding the CSS Flexbox Model</h1>
+
+  <!-- FLEX CONTAINER -->
+  <div class="flex-container">
+    <!-- FLEX ITEMS -->
+    <div class="flex-item item1">Box 1</div>
+    <div class="flex-item item2">Box 2</div>
+    <div class="flex-item item3">Box 3</div>
+    <div class="flex-item item4">Box 4</div>
+  </div>
+
+  <!-- Notes for beginners -->
+  <p style="margin-top: 30px; font-size: 16px;">
+    <b>Note:</b> Flexbox is powerful for aligning and distributing elements easily.<br>
+    Change <code>flex-direction</code> to <code>column</code> or 
+    <code>row-reverse</code> to see different layouts!
+  </p>
+</body>
+</html>

@@ -1,0 +1,34 @@
+/* External CSS Example */
+
+/* Style for the whole page */
+body {
+  background-color: #eaf6f6; /* Light blue background */
+  font-family: 'Verdana', sans-serif; /* Sets font for all text */
+}
+
+/* Style for heading */
+h1 {
+  color: #2c3e50; /* Navy blue text */
+  text-align: center; /* Centers heading */
+}
+
+/* Style for paragraph */
+p {
+  color: #34495e; /* Dark grayish-blue text */
+  font-size: 18px;
+  margin: 20px;
+}
+
+/* Style for button */
+button {
+  background-color: #27ae60; /* Green button */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer; /* Shows hand icon on hover */
+}
+
+button:hover {
+  background-color: #2ecc71; /* Lighter green on hover */
+}
